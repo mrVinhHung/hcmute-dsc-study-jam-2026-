@@ -1071,6 +1071,125 @@
       }
     }
 
+
+    /* Contact form */
+    .contact-section {
+      padding: 72px 0 96px;
+    }
+
+    .contact-card {
+      max-width: 760px;
+      margin-inline: auto;
+      padding: 48px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 24px 60px -32px rgba(0, 0, 0, 0.8);
+    }
+
+    .contact-heading {
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .contact-heading .placeholder-icon-wrap {
+      margin-bottom: 20px;
+    }
+
+    .contact-title {
+      margin-bottom: 10px;
+      color: var(--text-primary);
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .contact-description {
+      max-width: 52ch;
+      margin-inline: auto;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 22px;
+    }
+
+    .contact-field {
+      display: grid;
+      gap: 9px;
+    }
+
+    .contact-label {
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .contact-input {
+      width: 100%;
+      min-height: 50px;
+      padding: 13px 15px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      outline: none;
+      background: rgba(9, 11, 16, 0.68);
+      color: var(--text-primary);
+      font: inherit;
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .contact-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .contact-input:focus {
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 0 3px var(--accent-blue-soft);
+    }
+
+    .contact-message {
+      min-height: 160px;
+      resize: vertical;
+    }
+
+    .contact-submit-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .contact-submit {
+      min-width: 140px;
+    }
+
+    .contact-feedback {
+      min-height: 24px;
+      color: var(--accent-gold);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 720px) {
+      .contact-section {
+        padding: 44px 0 64px;
+      }
+      .contact-card {
+        padding: 32px 22px;
+      }
+      .contact-submit-row {
+        align-items: stretch;
+        flex-direction: column;
+      }
+      .contact-submit {
+        width: 100%;
+      }
+    }
+
     /* Respect reduced motion preferences */
     @media (prefers-reduced-motion: reduce) {
       *,
@@ -1357,30 +1476,55 @@
     </section>
 
     <!-- ======================================================================
-         TAB 3: LIÊN HỆ (COMING SOON PLACEHOLDER)
+         TAB 3: LIÊN HỆ
          ====================================================================== -->
-    <section id="view-contact" class="view-panel" aria-labelledby="contact-placeholder-title" hidden>
-      <div class="container placeholder-section">
-        <div class="placeholder-card">
-          <div class="placeholder-icon-wrap" aria-hidden="true">
-            <i class="fa-solid fa-code-pull-request"></i>
+    <section id="view-contact" class="view-panel" aria-labelledby="contact-title" hidden>
+      <div class="container contact-section">
+        <div class="contact-card">
+          <div class="contact-heading">
+            <div class="placeholder-icon-wrap" aria-hidden="true">
+              <i class="fa-regular fa-paper-plane"></i>
+            </div>
+            <span class="placeholder-kicker">HCM-UTE DSC · CODE TOÀN BUG</span>
+            <h2 id="contact-title" class="contact-title">Liên hệ</h2>
+            <p class="contact-description">
+              Có câu hỏi hoặc lời nhắn dành cho nhóm? Hãy để lại thông tin bên dưới nhé!
+            </p>
           </div>
-          <span class="placeholder-kicker">HCM-UTE DSC · KẾT NỐI CÙNG NHÓM</span>
-          <h2 id="contact-placeholder-title" class="placeholder-title">Kênh liên hệ &amp; GitHub Repository</h2>
-          <p class="placeholder-status">Nội dung sẽ được cập nhật</p>
-          <p class="placeholder-desc">
-            Coming Soon... Liên kết kho mã nguồn, kênh trao đổi và thông tin kết nối chính thức của nhóm CODE TOÀN BUG tại GIT &amp; GITHUB STUDY JAM 2026 sẽ sớm được mở tại đây.
-          </p>
-          <div class="placeholder-actions">
-            <button type="button" class="btn-primary" data-tab-target="home">
-              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-              <span>Quay lại Trang chủ</span>
-            </button>
-            <button type="button" class="btn-secondary" data-tab-target="about">
-              <i class="fa-regular fa-id-card" aria-hidden="true"></i>
-              <span>Xem Về chúng tôi</span>
-            </button>
-          </div>
+
+          <form id="contactForm" class="contact-form">
+            <div class="contact-field">
+              <label class="contact-label" for="contactName">Tên</label>
+              <input
+                class="contact-input"
+                type="text"
+                id="contactName"
+                name="name"
+                placeholder="Nhập tên của bạn"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="contact-field">
+              <label class="contact-label" for="contactMessage">Nội dung</label>
+              <textarea
+                class="contact-input contact-message"
+                id="contactMessage"
+                name="message"
+                placeholder="Nhập nội dung bạn muốn gửi..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="contact-submit-row">
+              <button type="submit" class="btn-primary contact-submit">
+                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                <span>Gửi</span>
+              </button>
+              <p id="contactFeedback" class="contact-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
@@ -1652,6 +1796,22 @@
         }
         document.body.removeChild(textarea);
       }
+
+      /* ----------------------------------------------------------------------
+         4. Contact form demo
+         ---------------------------------------------------------------------- */
+      const contactForm = document.getElementById('contactForm');
+      const contactFeedback = document.getElementById('contactFeedback');
+
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          if (!contactForm.reportValidity()) return;
+          contactFeedback.textContent = 'Đã kiểm tra thông tin! Đây là bản demo, biểu mẫu chưa kết nối máy chủ để gửi dữ liệu.';
+          contactForm.reset();
+        });
+      }
+
     })();
   </script>
 </body>
