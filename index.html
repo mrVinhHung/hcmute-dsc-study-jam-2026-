@@ -1,22 +1,28 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CODE TOÀN BUG — HCM-UTE DSC | GIT &amp; GITHUB STUDY JAM 2026</title>
-  <meta name="description" content="Website giới thiệu nhóm CODE TOÀN BUG tham gia chương trình GIT & GITHUB STUDY JAM 2026 của HCM-UTE DSC. Đó không phải là bug, đó là tính năng." />
+  <meta name="description"
+    content="Website giới thiệu nhóm CODE TOÀN BUG tham gia chương trình GIT & GITHUB STUDY JAM 2026 của HCM-UTE DSC. Đó không phải là bug, đó là tính năng." />
   <meta property="og:title" content="CODE TOÀN BUG — HCM-UTE DSC | GIT & GITHUB STUDY JAM 2026" />
-  <meta property="og:description" content="Đó không phải là bug, đó là tính năng. Đội thi tham gia GIT & GITHUB STUDY JAM 2026 của HCM-UTE DSC." />
+  <meta property="og:description"
+    content="Đó không phải là bug, đó là tính năng. Đội thi tham gia GIT & GITHUB STUDY JAM 2026 của HCM-UTE DSC." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#090B10" />
 
   <!-- Google Fonts: Plus Jakarta Sans (Display & Body) + JetBrains Mono (Code & Terminal) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Font Awesome 6 CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <style>
     /* ==========================================================================
@@ -340,6 +346,7 @@
         opacity: 0;
         transform: translateY(10px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
@@ -538,6 +545,7 @@
         opacity: 0;
         transform: translateY(14px) scale(0.98);
       }
+
       to {
         opacity: 1;
         transform: translateY(0) scale(1);
@@ -584,7 +592,8 @@
     .badge-image {
       width: 100%;
       height: 100%;
-      object-fit: contain; /* Hiển thị toàn bộ ảnh, không crop và không méo hình */
+      object-fit: contain;
+      /* Hiển thị toàn bộ ảnh, không crop và không méo hình */
       border-radius: 10px;
     }
 
@@ -696,7 +705,7 @@
       padding-right: 28px;
     }
 
-    .pillar-item + .pillar-item {
+    .pillar-item+.pillar-item {
       padding-left: 28px;
       border-left: 1px solid var(--border-hairline);
     }
@@ -1426,7 +1435,7 @@
         padding-right: 0;
       }
 
-      .pillar-item + .pillar-item {
+      .pillar-item+.pillar-item {
         padding-left: 0;
         padding-top: 28px;
         border-left: none;
@@ -1519,6 +1528,7 @@
 
     /* Respect reduced motion preferences */
     @media (prefers-reduced-motion: reduce) {
+
       *,
       *::before,
       *::after {
@@ -1530,6 +1540,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- ========================================================================
@@ -1540,7 +1551,8 @@
       <!-- Khu vực nhận diện CLB HCM-UTE DSC bên trái (chờ bổ sung file logo chính thức) -->
       <a href="#home" class="brand-link" data-tab-target="home" aria-label="HCM-UTE DSC - Về trang chủ">
         <!-- Vị trí đặt logo chính thức của CLB HCM-UTE DSC (ví dụ: <img src="assets/dsc-logo.png" alt="Logo HCM-UTE DSC">) -->
-        <span class="brand-logo-slot" title="Logo CLB HCM-UTE DSC (chờ bổ sung file logo chính thức)" aria-hidden="true">
+        <span class="brand-logo-slot" title="Logo CLB HCM-UTE DSC (chờ bổ sung file logo chính thức)"
+          aria-hidden="true">
           DSC
         </span>
         <span>HCM-UTE DSC</span>
@@ -1560,14 +1572,8 @@
       </nav>
 
       <!-- Nút Hamburger (Mobile) -->
-      <button
-        type="button"
-        id="mobileMenuToggle"
-        class="mobile-menu-btn"
-        aria-label="Mở menu điều hướng"
-        aria-expanded="false"
-        aria-controls="mobileNavDrawer"
-      >
+      <button type="button" id="mobileMenuToggle" class="mobile-menu-btn" aria-label="Mở menu điều hướng"
+        aria-expanded="false" aria-controls="mobileNavDrawer">
         <i class="fa-solid fa-bars" aria-hidden="true"></i>
       </button>
     </div>
@@ -1655,13 +1661,9 @@
           <div class="hero-visual">
             <div class="badge-frame-outer">
               <div class="badge-frame-inner">
-                <img
-                  id="teamBadgeImg"
-                  src="assets/team.png"
+                <img id="teamBadgeImg" src="assets/team.png"
                   alt="Mascot Chiikawa chính thức của nhóm CODE TOÀN BUG — HCM-UTE DSC Git & GitHub Study Jam 2026"
-                  class="badge-image"
-                  loading="eager"
-                />
+                  class="badge-image" loading="eager" />
                 <!-- Fallback an toàn nếu file ảnh chưa tồn tại -->
                 <div id="teamBadgeFallback" class="badge-fallback" aria-hidden="true">
                   <div class="badge-fallback-icon">
@@ -1697,8 +1699,10 @@
             <p class="about-lead">
               <strong>CODE TOÀN BUG</strong> là tập hợp những bạn trẻ đam mê lập trình cùng hội tụ tại chương trình
               <strong>GIT &amp; GITHUB STUDY JAM 2026</strong> do <strong>HCM-UTE DSC</strong> tổ chức.
-              Chúng mình tin rằng mỗi dòng code viết ra — dù hoàn hảo hay còn vấp váp — đều là một commit đáng giá trên hành trình trưởng thành cùng công nghệ.
-              Với tinh thần học hỏi không ngừng, phối hợp teamwork chặt chẽ và không ngại đối mặt với những xung đột (conflict) hay lỗi phát sinh,
+              Chúng mình tin rằng mỗi dòng code viết ra — dù hoàn hảo hay còn vấp váp — đều là một commit đáng giá trên
+              hành trình trưởng thành cùng công nghệ.
+              Với tinh thần học hỏi không ngừng, phối hợp teamwork chặt chẽ và không ngại đối mặt với những xung đột
+              (conflict) hay lỗi phát sinh,
               cả nhóm luôn sẵn sàng cùng nhau debug mọi vấn đề và chinh phục trọn vẹn từng thử thách của chương trình.
             </p>
 
@@ -1707,7 +1711,8 @@
                 <span class="pillar-index">01. Tinh thần học hỏi</span>
                 <h3 class="pillar-title">Làm chủ quy trình Git chuẩn mực</h3>
                 <p class="pillar-desc">
-                  Thực hành bài bản từ quản lý nhánh, viết commit rõ ràng đến review code chuyên nghiệp trong môi trường thực tế.
+                  Thực hành bài bản từ quản lý nhánh, viết commit rõ ràng đến review code chuyên nghiệp trong môi trường
+                  thực tế.
                 </p>
               </div>
 
@@ -1715,7 +1720,8 @@
                 <span class="pillar-index">02. Sức mạnh Teamwork</span>
                 <h3 class="pillar-title">Đồng bộ nhịp nhàng qua từng Pull Request</h3>
                 <p class="pillar-desc">
-                  Lắng nghe, hỗ trợ lẫn nhau và cùng giải quyết mọi merge conflict để hướng tới sản phẩm chung chất lượng nhất.
+                  Lắng nghe, hỗ trợ lẫn nhau và cùng giải quyết mọi merge conflict để hướng tới sản phẩm chung chất
+                  lượng nhất.
                 </p>
               </div>
 
@@ -1723,7 +1729,8 @@
                 <span class="pillar-index">03. Chinh phục thử thách</span>
                 <h3 class="pillar-title">Biến áp lực thành động lực sáng tạo</h3>
                 <p class="pillar-desc">
-                  Giữ vững sự hài hước của dân lập trình, kiên trì gỡ rối từng bài toán khó và hoàn thiện tư duy kỹ sư phần mềm.
+                  Giữ vững sự hài hước của dân lập trình, kiên trì gỡ rối từng bài toán khó và hoàn thiện tư duy kỹ sư
+                  phần mềm.
                 </p>
               </div>
             </div>
@@ -1927,9 +1934,32 @@
           </div>
           <span class="placeholder-kicker">HCM-UTE DSC · KẾT NỐI CÙNG NHÓM</span>
           <h2 id="contact-placeholder-title" class="placeholder-title">Kênh liên hệ &amp; GitHub Repository</h2>
-          <p class="placeholder-status">Nội dung sẽ được cập nhật</p>
+          <p class="placeholder-status"></p>
           <p class="placeholder-desc">
-            Coming Soon... Liên kết kho mã nguồn, kênh trao đổi và thông tin kết nối chính thức của nhóm CODE TOÀN BUG tại GIT &amp; GITHUB STUDY JAM 2026 sẽ sớm được mở tại đây.
+            <!-- Bắt đầu phần Liên hệ -->
+          <section id="contact" class="contact-section">
+            <div class="contact-container">
+              <p class="contact-subtitle">HCM-UTE DSC · KẾT NỐI CÙNG NHÓM</p>
+              <h2 class="contact-title">Liên hệ</h2>
+
+              <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                  <label for="sender-name">Tên</label>
+                  <input type="text" id="sender-name" name="name" placeholder="Nhập tên của bạn..." required />
+                </div>
+
+                <div class="form-group">
+                  <label for="sender-message">Nội dung</label>
+                  <input type="text" id="sender-message" name="message"
+                    placeholder="Nhập nội dung lời nhắn cho CODE TOÀN BUG..." required />
+                </div>
+
+                <button type="submit" class="btn-submit">Gửi</button>
+              </form>
+            </div>
+          </section>
+          <!-- Kết thúc phần Liên hệ -->
+
           </p>
           <div class="placeholder-actions">
             <button type="button" class="btn-primary" data-tab-target="home">
@@ -2215,4 +2245,5 @@
     })();
   </script>
 </body>
+
 </html>
