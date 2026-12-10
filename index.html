@@ -1783,30 +1783,141 @@
     <!-- ======================================================================
          TAB 2: VỀ CHÚNG TÔI (THEO THIẾT KẾ DARK TECH REFERENCE)
          ====================================================================== -->
-    <section id="view-about" class="view-panel" aria-labelledby="about-placeholder-title" hidden>
-      <div class="container placeholder-section">
-        <!-- THẺ THÔNG TIN CÁ NHÂN: LÊ ANH KHOA (26110123) -->
-     <article id="about-26110123" style="max-width: 820px; margin: 0 auto; padding: 32px; border-radius: 18px; background: rgba(16, 20, 30, 0.85); border: 1px solid rgba(214, 181, 109, 0.45); display: flex; flex-wrap: wrap; align-items: center; gap: 28px; text-align: left; box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
-       <img
-         src="assets/members/26110123.jpg"
-         alt="Ảnh đại diện của Lê Anh Khoa"
-         style="width: 170px; height: 170px; border-radius: 50%; object-fit: cover; border: 3px solid #D6B56D; flex-shrink: 0; margin-inline: auto;"
-       />
-       <div style="flex: 1; min-width: 260px;">
-         <span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(214, 181, 109, 0.14); border: 1px solid rgba(214, 181, 109, 0.45); color: #D6B56D; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 700; margin-bottom: 10px;">
-           THÀNH VIÊN · CODE TOÀN BUG
-         </span>
-         <h2 id="about-26110123-title" style="font-size: 1.75rem; font-weight: 800; color: #F3F6FC; margin-bottom: 8px;">
-           LÊ ANH KHOA
-         </h2>
-         <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: #60A5FA; margin-bottom: 14px;">
-           HCMUTE · Công nghệ thông tin · MSSV: <strong style="color: #D6B56D;">26110123</strong>
-         </p>
-         <p style="font-size: 0.98rem; line-height: 1.68; color: #A6B2C8;">
-           Xin chào, mình là Lê Anh Khoa, sinh viên năm nhất ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật TP.HCM (HCMUTE). Mình đam mê lập trình, phát triển game và thiết kế logic game. Rất vui được đồng hành cùng mọi người trong Git &amp; GitHub Study Jam 2026!
-         </p>
-       </div>
-     </article>
+    <section id="view-about" class="view-panel" aria-labelledby="about-team-title" hidden>
+      <div class="team-section">
+
+        <!-- Đường mạch PCB trang trí 2 bên đồng bộ giao diện mẫu -->
+        <svg class="team-circuit team-circuit--left" viewBox="0 0 240 600" fill="none" aria-hidden="true">
+          <path d="M0 160 L54 214 L54 320 L118 384 L118 520" stroke="#3B82F6" stroke-opacity="0.32" stroke-width="1.4" />
+          <path d="M0 430 L42 388 L42 290 L86 246" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="1.2" />
+          <circle cx="54" cy="214" r="3" fill="#60A5FA" fill-opacity="0.55" />
+          <circle cx="118" cy="384" r="3" fill="#3B82F6" fill-opacity="0.45" />
+        </svg>
+
+        <svg class="team-circuit team-circuit--right" viewBox="0 0 240 600" fill="none" aria-hidden="true">
+          <path d="M240 80 L176 144 L176 260 L122 314 L122 470 L188 536" stroke="#D6B56D" stroke-opacity="0.34" stroke-width="1.4" />
+          <path d="M240 190 L196 234 L196 360 L152 404" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2" />
+          <circle cx="176" cy="144" r="3" fill="#D6B56D" fill-opacity="0.55" />
+          <circle cx="122" cy="314" r="3" fill="#D6B56D" fill-opacity="0.5" />
+        </svg>
+
+        <div class="container">
+
+          <!-- Header trang Về chúng tôi -->
+          <header class="team-section-header">
+            <span class="team-kicker">&lt;/&gt; CODE TOÀN BUG · MEMBER PROFILE &lt;/&gt;</span>
+
+            <div class="team-title-row">
+              <span class="team-title-line team-title-line--left" aria-hidden="true"></span>
+              <h2 id="about-team-title" class="team-title">
+                VỀ <span class="accent-blue">CHÚNG TÔI</span>
+              </h2>
+              <span class="team-title-line team-title-line--right" aria-hidden="true"></span>
+            </div>
+
+            <div class="team-branch-wrap">
+              <span class="team-branch-chevron" aria-hidden="true">&lt;</span>
+              <div class="team-branch-pill">
+                <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+                <span>feature/about-26110306</span>
+              </div>
+              <span class="team-branch-chevron" aria-hidden="true">&gt;</span>
+            </div>
+          </header>
+
+          <!-- Danh sách Profile Card (Mỗi thành viên copy 1 <article class="member-card"> trên branch riêng) -->
+          <div class="team-grid">
+
+            <!-- ==============================================================
+                 PROFILE CARD MẪU — NHÂN BẢN KHỐI <article class="member-card">
+                 KHI THÊM THÀNH VIÊN MỚI TRÊN BRANCH GIT RIÊNG:
+                 1. Thay ảnh tại src="assets/members/<MSSV>.jpg" và alt
+                 2. Cập nhật họ tên (.member-name) và MSSV (.student-id)
+                 3. Cập nhật giới thiệu (.member-intro) và các thẻ (.member-tag)
+                 ============================================================== -->
+            <article class="member-card">
+              <div class="member-card-main">
+
+                <!-- Cột trái: Ảnh đại diện tròn viền vàng + vòng cung xanh -->
+                <div class="member-avatar-stage">
+                  <span class="member-avatar-orbit" aria-hidden="true"></span>
+                  <div class="member-avatar-wrap">
+                    <img
+                      src="assets\members\anhtui.jpg"
+                      alt="Ảnh đại diện của Huỳnh Trung Trí Kiên"
+                      class="member-avatar"
+                      loading="lazy"
+                      onerror="this.style.display='none'; this.nextElementSibling.classList.add('is-visible'); this.nextElementSibling.setAttribute('aria-hidden', 'false');"
+                    />
+                    <!-- Khung hiển thị thay thế nếu chưa đặt file ảnh -->
+                    <div class="member-avatar-fallback" aria-hidden="true">
+                      <i class="fa-solid fa-user-astronaut"></i>
+                      <span>Đặt ảnh tại<br /><code>"assets\members\anhtui.jpg"</code></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Cột phải: Badge vai trò, Tên, Badge trường & MSSV, Giới thiệu, Thẻ kỹ năng -->
+                <div class="member-body">
+                  <span class="member-role-badge">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <span>THÀNH VIÊN</span>
+                  </span>
+
+                  <h3 class="member-name">Huỳnh Trung Trí Kiên</h3>
+
+                  <div class="member-meta-pill">
+                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                    <span>HCMUTE · INFORMATION TECHNOLOGY · <span class="student-id">26110306</span></span>
+                  </div>
+
+                  <p class="member-intro">
+                    I'm a freshman at HCMUTE who is passionate about web and app development. In my free time, I enjoy playing the guitar, gaming, reading books, and listening to music.
+                  </p>
+
+                  <div class="member-tags">
+                    <span class="member-tag">
+                      <i class="fa-solid fa-code" aria-hidden="true"></i>
+                      <span>Programming</span>
+                    </span>
+                    <span class="member-tag">
+                      <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                      <span>Web Development</span>
+                    </span>
+                    <span class="member-tag">
+                      <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+                      <span>Game development</span>
+                    </span>
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="member-card-footer">
+                <span class="member-card-contrib">
+                  <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+                  <span>Contributing to Git &amp; GitHub Study Jam 2026</span>
+                </span>
+                <span>MSSV: 26110306</span>
+              </div>
+            </article>
+            <!-- HẾT PROFILE CARD MẪU -->
+
+          </div>
+
+          <!-- Điều hướng nhanh đồng bộ -->
+          <div class="team-actions">
+            <button type="button" class="btn-primary" data-tab-target="home">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              <span>Quay lại Trang chủ</span>
+            </button>
+            <button type="button" class="btn-secondary" data-tab-target="contact">
+              <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+              <span>Chuyển sang Liên hệ</span>
+            </button>
+          </div>
+
+        </div>
       </div>
     </section>
 
